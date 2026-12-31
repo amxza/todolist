@@ -31,7 +31,7 @@ export class Formtodo {
     handleFormSubmit() {
         const title = document.getElementById("title").value.trim();
         const description = document.getElementById("description").value.trim();
-        const dueDate = document.getElementById("dueDate").trim();
+        const dueDate = document.getElementById("dueDate").value;
         const priority = document.getElementById("priority").checked;
 
         this.addTodo(title, description, dueDate, priority);
@@ -80,7 +80,7 @@ export class Formtodo {
         toggleBtn.classList.add("card-buttons");
         toggleBtn.textContent = "Toggle Priority";
         toggleBtn.addEventListener("click", () => {
-            book.togglePriority();
+            todo.togglePriority();
             this.displayTodo();
         });
 
